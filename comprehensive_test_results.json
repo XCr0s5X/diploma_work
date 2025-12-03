@@ -1,0 +1,541 @@
+{
+  "config": {
+    "fruit_types": [
+      "Apple",
+      "Banana"
+    ],
+    "batch_size": 4,
+    "epochs": 3,
+    "image_size": [
+      128,
+      128
+    ]
+  },
+  "results": [
+    {
+      "status": "success",
+      "model_name": "cnn",
+      "time": 632.0030090808868,
+      "final_accuracy": 0.7384780049324036,
+      "final_loss": 0.5712254047393799,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "training_history": {
+        "epochs": 3,
+        "final_train_acc": 0.7445902824401855,
+        "final_val_acc": 0.7408983707427979,
+        "best_val_acc": 0.7408983707427979,
+        "min_val_loss": 0.5594941973686218,
+        "training_loss": [
+          0.8133166432380676,
+          0.6201267838478088,
+          0.5356227159500122
+        ],
+        "validation_loss": [
+          0.6227349638938904,
+          0.9236646890640259,
+          0.5594941973686218
+        ],
+        "training_accuracy": [
+          0.568523108959198,
+          0.6797918677330017,
+          0.7445902824401855
+        ],
+        "validation_accuracy": [
+          0.6609929203987122,
+          0.464775413274765,
+          0.7408983707427979
+        ]
+      },
+      "prediction_shape": "(4, 2)",
+      "model_params": 1440674,
+      "advanced_metrics": {
+        "model_name": "cnn",
+        "accuracy": 0.7384780278670954,
+        "balanced_accuracy": 0.7137069735929221,
+        "precision": 0.7749846185801458,
+        "recall": 0.7384780278670954,
+        "f1_score": 0.7206690359338863,
+        "auc_score": 0.90637881483668,
+        "average_precision": 0.9335575352101931,
+        "matthews_corrcoef": 0.4933645716699072,
+        "cohen_kappa": 0.44683503242055234,
+        "per_class_metrics": {
+          "class_0": {
+            "precision": 0.8758169934640523,
+            "recall": 0.48259303721488594,
+            "f1_score": 0.6222910216718266,
+            "support": 833
+          },
+          "class_1": {
+            "precision": 0.6936744847192609,
+            "recall": 0.9448209099709584,
+            "f1_score": 0.8,
+            "support": 1033
+          }
+        },
+        "confusion_matrix": [
+          [
+            402,
+            431
+          ],
+          [
+            57,
+            976
+          ]
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "model_name": "improved_cnn",
+      "time": 843.8363490104675,
+      "final_accuracy": 0.8494104743003845,
+      "final_loss": 0.4181059002876282,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "training_history": {
+        "epochs": 3,
+        "final_train_acc": 0.7936620712280273,
+        "final_val_acc": 0.8491725921630859,
+        "best_val_acc": 0.8491725921630859,
+        "min_val_loss": 0.405769407749176,
+        "training_loss": [
+          0.6798871159553528,
+          0.5880681872367859,
+          0.4661191701889038
+        ],
+        "validation_loss": [
+          0.83503258228302,
+          0.6409351825714111,
+          0.405769407749176
+        ],
+        "training_accuracy": [
+          0.6268180012702942,
+          0.7024949789047241,
+          0.7936620712280273
+        ],
+        "validation_accuracy": [
+          0.6255319118499756,
+          0.6203309893608093,
+          0.8491725921630859
+        ]
+      },
+      "prediction_shape": "(4, 2)",
+      "model_params": 11410802,
+      "advanced_metrics": {
+        "model_name": "improved_cnn",
+        "accuracy": 0.8494105037513398,
+        "balanced_accuracy": 0.8400485073022432,
+        "precision": 0.8543344706867761,
+        "recall": 0.8494105037513398,
+        "f1_score": 0.8474742800447935,
+        "auc_score": 0.9196259336261124,
+        "average_precision": 0.9303092934336071,
+        "matthews_corrcoef": 0.6979084934887588,
+        "cohen_kappa": 0.6906108056630427,
+        "per_class_metrics": {
+          "class_0": {
+            "precision": 0.8931623931623932,
+            "recall": 0.7527010804321729,
+            "f1_score": 0.8169381107491857,
+            "support": 833
+          },
+          "class_1": {
+            "precision": 0.8230240549828178,
+            "recall": 0.9273959341723137,
+            "f1_score": 0.8720983158852982,
+            "support": 1033
+          }
+        },
+        "confusion_matrix": [
+          [
+            627,
+            206
+          ],
+          [
+            75,
+            958
+          ]
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "model_name": "resnet50",
+      "time": 598.6962552070618,
+      "final_accuracy": 0.9662379622459412,
+      "final_loss": 0.10522447526454926,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "training_history": {
+        "epochs": 3,
+        "final_train_acc": 0.8810452818870544,
+        "final_val_acc": 0.970685601234436,
+        "best_val_acc": 0.9711583852767944,
+        "min_val_loss": 0.08357153087854385,
+        "training_loss": [
+          0.3971957266330719,
+          0.3250195384025574,
+          0.2825384736061096
+        ],
+        "validation_loss": [
+          0.09524532407522202,
+          0.13964109122753143,
+          0.08357153087854385
+        ],
+        "training_accuracy": [
+          0.8365851044654846,
+          0.8650822043418884,
+          0.8810452818870544
+        ],
+        "validation_accuracy": [
+          0.9711583852767944,
+          0.936170220375061,
+          0.970685601234436
+        ]
+      },
+      "prediction_shape": "(4, 2)",
+      "model_params": 24779906,
+      "advanced_metrics": {
+        "model_name": "resnet50",
+        "accuracy": 0.9662379421221865,
+        "balanced_accuracy": 0.9682279494566461,
+        "precision": 0.9673015660080172,
+        "recall": 0.9662379421221865,
+        "f1_score": 0.9663016145401331,
+        "auc_score": 0.9946286355781423,
+        "average_precision": 0.9954901430612572,
+        "matthews_corrcoef": 0.9329286680763491,
+        "cohen_kappa": 0.9320150961902129,
+        "per_class_metrics": {
+          "class_0": {
+            "precision": 0.9405034324942791,
+            "recall": 0.9867947178871549,
+            "f1_score": 0.9630931458699473,
+            "support": 833
+          },
+          "class_1": {
+            "precision": 0.9889112903225806,
+            "recall": 0.9496611810261375,
+            "f1_score": 0.9688888888888889,
+            "support": 1033
+          }
+        },
+        "confusion_matrix": [
+          [
+            822,
+            11
+          ],
+          [
+            52,
+            981
+          ]
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "model_name": "efficientnetb0",
+      "time": 548.7035856246948,
+      "final_accuracy": 0.6307609677314758,
+      "final_loss": 0.6542783379554749,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "training_history": {
+        "epochs": 3,
+        "final_train_acc": 0.5770367980003357,
+        "final_val_acc": 0.5881796479225159,
+        "best_val_acc": 0.644444465637207,
+        "min_val_loss": 0.6490451693534851,
+        "training_loss": [
+          0.775490939617157,
+          0.6958892941474915,
+          0.6758868098258972
+        ],
+        "validation_loss": [
+          0.6490451693534851,
+          0.6717102527618408,
+          0.6803616881370544
+        ],
+        "training_accuracy": [
+          0.5504316091537476,
+          0.5684048533439636,
+          0.5770367980003357
+        ],
+        "validation_accuracy": [
+          0.644444465637207,
+          0.5650117993354797,
+          0.5881796479225159
+        ]
+      },
+      "prediction_shape": "(4, 2)",
+      "model_params": 4845477,
+      "advanced_metrics": {
+        "model_name": "efficientnetb0",
+        "accuracy": 0.6307609860664523,
+        "balanced_accuracy": 0.6350116038671034,
+        "precision": 0.6402664769826695,
+        "recall": 0.6307609860664523,
+        "f1_score": 0.6315878384982572,
+        "auc_score": 0.6723270140582855,
+        "average_precision": 0.7206057287342098,
+        "matthews_corrcoef": 0.2688090306852704,
+        "cohen_kappa": 0.2654877974928844,
+        "per_class_metrics": {
+          "class_0": {
+            "precision": 0.573469387755102,
+            "recall": 0.6746698679471789,
+            "f1_score": 0.6199669056811914,
+            "support": 833
+          },
+          "class_1": {
+            "precision": 0.6941309255079007,
+            "recall": 0.5953533397870281,
+            "f1_score": 0.6409588327253778,
+            "support": 1033
+          }
+        },
+        "confusion_matrix": [
+          [
+            562,
+            271
+          ],
+          [
+            418,
+            615
+          ]
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "model_name": "vgg16",
+      "time": 968.6361796855927,
+      "final_accuracy": 0.9662379622459412,
+      "final_loss": 0.11446866393089294,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "training_history": {
+        "epochs": 3,
+        "final_train_acc": 0.8678018450737,
+        "final_val_acc": 0.9664302468299866,
+        "best_val_acc": 0.9664302468299866,
+        "min_val_loss": 0.12507805228233337,
+        "training_loss": [
+          0.42338430881500244,
+          0.35123947262763977,
+          0.31717562675476074
+        ],
+        "validation_loss": [
+          0.15698637068271637,
+          0.1580163538455963,
+          0.12507805228233337
+        ],
+        "training_accuracy": [
+          0.817547619342804,
+          0.8488825559616089,
+          0.8678018450737
+        ],
+        "validation_accuracy": [
+          0.944208025932312,
+          0.9408983588218689,
+          0.9664302468299866
+        ]
+      },
+      "prediction_shape": "(4, 2)",
+      "model_params": 15114306,
+      "advanced_metrics": {
+        "model_name": "vgg16",
+        "accuracy": 0.9662379421221865,
+        "balanced_accuracy": 0.9677630974945641,
+        "precision": 0.966952893519378,
+        "recall": 0.9662379421221865,
+        "f1_score": 0.9662918098384076,
+        "auc_score": 0.9959511394102656,
+        "average_precision": 0.9969428195427295,
+        "matthews_corrcoef": 0.9325447207253139,
+        "cohen_kappa": 0.9319521318284905,
+        "per_class_metrics": {
+          "class_0": {
+            "precision": 0.9445727482678984,
+            "recall": 0.9819927971188476,
+            "f1_score": 0.96291936433196,
+            "support": 833
+          },
+          "class_1": {
+            "precision": 0.985,
+            "recall": 0.9535333978702807,
+            "f1_score": 0.9690113133300541,
+            "support": 1033
+          }
+        },
+        "confusion_matrix": [
+          [
+            818,
+            15
+          ],
+          [
+            48,
+            985
+          ]
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "model_name": "mobilenetv2",
+      "time": 229.87850975990295,
+      "final_accuracy": 0.984994649887085,
+      "final_loss": 0.06253673881292343,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "training_history": {
+        "epochs": 3,
+        "final_train_acc": 0.8799811005592346,
+        "final_val_acc": 0.9739952683448792,
+        "best_val_acc": 0.9739952683448792,
+        "min_val_loss": 0.07972190529108047,
+        "training_loss": [
+          0.4209153950214386,
+          0.3185723125934601,
+          0.2893349528312683
+        ],
+        "validation_loss": [
+          0.12265926599502563,
+          0.15475624799728394,
+          0.07972190529108047
+        ],
+        "training_accuracy": [
+          0.8219226598739624,
+          0.8630720376968384,
+          0.8799811005592346
+        ],
+        "validation_accuracy": [
+          0.9565011858940125,
+          0.9451536536216736,
+          0.9739952683448792
+        ]
+      },
+      "prediction_shape": "(4, 2)",
+      "model_params": 3053890,
+      "advanced_metrics": {
+        "model_name": "mobilenetv2",
+        "accuracy": 0.984994640943194,
+        "balanced_accuracy": 0.9864472410454985,
+        "precision": 0.9854826200995129,
+        "recall": 0.984994640943194,
+        "f1_score": 0.985015573162902,
+        "auc_score": 0.9985264192801999,
+        "average_precision": 0.9989520648030152,
+        "matthews_corrcoef": 0.9701833007967868,
+        "cohen_kappa": 0.9697389865966091,
+        "per_class_metrics": {
+          "class_0": {
+            "precision": 0.967479674796748,
+            "recall": 1.0,
+            "f1_score": 0.9834710743801653,
+            "support": 833
+          },
+          "class_1": {
+            "precision": 1.0,
+            "recall": 0.972894482090997,
+            "f1_score": 0.9862610402355251,
+            "support": 1033
+          }
+        },
+        "confusion_matrix": [
+          [
+            833,
+            0
+          ],
+          [
+            28,
+            1005
+          ]
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "model_name": "inceptionv3",
+      "time": 404.67287397384644,
+      "final_accuracy": 0.9539121389389038,
+      "final_loss": 0.14984695613384247,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "training_history": {
+        "epochs": 3,
+        "final_train_acc": 0.8475818634033203,
+        "final_val_acc": 0.9531915187835693,
+        "best_val_acc": 0.9531915187835693,
+        "min_val_loss": 0.14304481446743011,
+        "training_loss": [
+          0.4704477787017822,
+          0.36141517758369446,
+          0.352732390165329
+        ],
+        "validation_loss": [
+          0.18141646683216095,
+          0.14304481446743011,
+          0.14862322807312012
+        ],
+        "training_accuracy": [
+          0.7983918786048889,
+          0.8415513634681702,
+          0.8475818634033203
+        ],
+        "validation_accuracy": [
+          0.9281324148178101,
+          0.9527186751365662,
+          0.9531915187835693
+        ]
+      },
+      "prediction_shape": "(4, 2)",
+      "model_params": 22994978,
+      "advanced_metrics": {
+        "model_name": "inceptionv3",
+        "accuracy": 0.9539121114683816,
+        "balanced_accuracy": 0.954306214257242,
+        "precision": 0.9541320962525937,
+        "recall": 0.9539121114683816,
+        "f1_score": 0.9539514614709443,
+        "auc_score": 0.9874373757247333,
+        "average_precision": 0.9918394044327,
+        "matthews_corrcoef": 0.9070620829481004,
+        "cohen_kappa": 0.9069260830378302,
+        "per_class_metrics": {
+          "class_0": {
+            "precision": 0.9399293286219081,
+            "recall": 0.957983193277311,
+            "f1_score": 0.9488703923900119,
+            "support": 833
+          },
+          "class_1": {
+            "precision": 0.9655850540806293,
+            "recall": 0.9506292352371732,
+            "f1_score": 0.9580487804878048,
+            "support": 1033
+          }
+        },
+        "confusion_matrix": [
+          [
+            798,
+            35
+          ],
+          [
+            51,
+            982
+          ]
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "total_models": 7,
+    "successful_models": 7,
+    "failed_models": 0,
+    "total_time": 4232.916936635971,
+    "best_model": "mobilenetv2"
+  }
+}
